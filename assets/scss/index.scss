@@ -1,5 +1,8 @@
-$govuk-global-styles: true;
-$path: "/assets/images/";
+@use 'pkg:govuk-frontend' with (
+  $govuk-global-styles: true,
+  $govuk-page-width: 1170px,
+);
+@use 'pkg:@ministryofjustice/frontend';
 
 $moj-page-width: 1170px;
 $govuk-page-width: $moj-page-width;
